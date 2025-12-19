@@ -1,0 +1,33 @@
+# Dépendances
+node_modules/
+*/node_modules/
+
+# Variables d'environnement (IMPORTANT !)
+.env
+*/.env
+server/.env
+
+# Fichiers de production
+client/build/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Tests
+coverage/
+.nyc_output/
