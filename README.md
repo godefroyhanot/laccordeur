@@ -158,4 +158,4 @@ Je voudrais savoir si vous pouvez m'aider avec ce projet.
 
 ## 📄 Licence
 
-ISC
+Ce projet est sous licence MIT.
